@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+html,body{
+    box-sizing: border-box
+}
+
+
+.nav{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 30px;
+
+    box-shadow: 20px 40px solid  black;
+}
+
+.navbox{
+    display: flex;
+     border-bottom: 1px solid  black;
+    justify-content: space-evenly;
+    width: 100%; 
+    height: auto;
+}
+
+
+#heart{
+    width: 20px;
+    height: 20px;
+    margin-top: 2px;
+}
+
+
+
+input{
+    width: 14rem;
+}
+
+
+#search{
+    width: 20px;
+    height: 20px;
+}
+
+
+#searchIcon{
+    color: black;
+    margin-top: 9px;
+}
+
+a{
+    margin-top: 9px;
+    font-size: medium;
+    text-decoration: none;
+    color: black;
+}
+
+
+#cart{
+    margin-top: 9px;
+}
+
+
+#heartBtn{
+    background: none;
+    border: none;
+
+}
+
+
+.secondbox{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.left{
+     background: red;
+    width: 10rem;
+    height: 20rem;
+   border: 1px 1px 1px 10px  solid  black;    
+}
